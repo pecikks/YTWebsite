@@ -43,4 +43,3 @@ Extra: light/dark mode button in the header (it remembers your choice).
 - `js/theme.js` - light/dark mode
 - `docs/CREDITS.md` - libraries and photos
 - `docs/TESTING.md` - what I tested
-- `docs/package.py` - makes the ZIP for submitting (`python3 docs/package.py`)
